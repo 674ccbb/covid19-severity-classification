@@ -67,7 +67,7 @@ Given the small sample size, these findings should be interpreted with caution a
 
 ## Data Availability
 
-The original dataset is publicly available through CELLxGENE. Raw data are not included in this repository.
+The original dataset is publicly available through CZ CELLxGENE Discover. Raw data are not included in this repository.
 
 ## Reference
 
