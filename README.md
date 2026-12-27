@@ -49,6 +49,18 @@ The combined model improved mean ROC-AUC by 0.0308 compared with the baseline mo
 
 After adjusting for sample type and sampling day, the improvement decreased to 0.0212.
 
+### Model Performance
+
+![Model Performance](figures/auc.png)
+
+*Figure 1. Distribution of ROC-AUC scores across 100 validation folds for the three logistic regression models.*
+
+### Incremental Value of Immune Cell Proportions
+
+![Incremental Value](figures/delta.png)
+
+*Figure 2. Distribution of ΔAUC across 20 cross-validation repetitions in the primary and sensitivity analyses. The dashed line represents no improvement over the corresponding baseline model.*
+
 ## Conclusion
 
 Age and sex alone showed strong classification performance in this cohort. Adding immune cell proportions led to a modest improvement, although the gain was smaller after accounting for sampling characteristics.
